@@ -13,7 +13,8 @@
 <p>Location access is requested only when you choose to enable it, and tracking runs only while a workout is in progress. It continues in the background if you lock your phone mid-run, so your distance stays accurate, and stops when the workout ends. Running indoors or on a treadmill? You can decline location entirely — the timers, heart-rate zones, and voice coaching all work without it.</p>
 
 <h2>Heart rate and Bluetooth</h2>
-<p>ZoneRun reads your heart rate from a Bluetooth heart-rate monitor (such as a chest strap or armband) over a direct connection between your phone and that device. Heart rate is processed on your device to determine your training zone and is stored only on your device as part of your workout history. Bluetooth is used solely to find and connect to heart-rate monitors; the app does not log or transmit information about any other devices around you.</p>
+<p>ZoneRun reads your heart rate from a Bluetooth heart-rate monitor (such as a chest strap or armband) over a direct connection between your phone and that device. Heart rate is processed on your device to determine your training zone and is stored only on your device as part of your workout history.</p>
+<p>To find your monitor, the app briefly scans for nearby Bluetooth devices and shows you only the ones whose names look like a heart-rate monitor. That scan happens entirely on your phone: nothing about the devices around you is stored after the scan or transmitted anywhere.</p>
 
 <h2>Profile information</h2>
 <p>Your first name (optional), age, and fitness level are used only to calculate your maximum heart rate and training zones, and never leave your device.</p>
@@ -22,7 +23,7 @@
 <p>Completed workouts — duration, distance, average pace, heart-rate averages, and time spent in each zone — are saved on your device, and are included in your device backups if you have those enabled. They are never uploaded.</p>
 
 <h2>Apple Health</h2>
-<p>ZoneRun can save a finished workout to Apple Health, but only when you tap the "Save to Apple Health" button on the workout summary. This is one-way: the app <strong>writes</strong> a running workout with its duration, distance, and average heart rate, and <strong>never reads</strong> any health data from you. If you never tap the button, nothing is written at all.</p>
+<p>ZoneRun can save a finished workout to Apple Health, but only when you tap the "Save to Apple Health" button on the workout summary. This is strictly one-way: the app <strong>writes</strong> a running workout — its duration, your average heart rate, and the distance you covered — and <strong>never asks for permission to read anything from Apple Health</strong>, so it cannot see any health data already stored there. If you never tap the button, nothing is written at all.</p>
 
 <h2>Network requests</h2>
 <p>The app makes no network requests during normal use. Everything, including the coach voices, is bundled in the app. There are two exceptions, both of which happen only when you deliberately tap something:</p>
